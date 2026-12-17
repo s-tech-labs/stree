@@ -1,0 +1,9 @@
+[package]
+name = "stree"
+version = "0.1.1"
+edition = "2021"
+description = "Single-command static file server for local development. Serves a directory over HTTP."
+license = "MIT"
+repository = "https://github.com/s-tech-labs/stree"
+
+[dependencies]
